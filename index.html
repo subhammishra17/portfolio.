@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SUBHAM MISHRA PORTFOLIO</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+      @media (max-width: 768px) {
+
+  .header {
+    padding: 20px 10px;
+  }
+
+  .header h1 {
+    font-size: 2em;
+  }
+
+  .header p {
+    font-size: 1em;
+  }
+
+  .nav a {
+    display: inline-block;
+    margin: 8px 10px;
+    font-size: 0.95em;
+  }
+
+  .section {
+    padding: 20px;
+  }
+
+  .skills-list {
+    gap: 8px;
+  }
+
+  .skills-list li {
+    font-size: 0.85em;
+    padding: 6px 12px;
+  }
+
+  .project-grid {
+    grid-template-columns: 1fr; /* Single column for projects */
+  }
+
+  .contact-list li {
+    display: block;
+    margin: 10px 0;
+  }
+}
+
+        
+        /* General Styles */
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f7f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Header */
+        .header {
+            background-color: #ffffff;
+            padding: 40px 0;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 3em;
+            color: #007bff;
+        }
+
+        .header p {
+            margin: 10px 0 0;
+            font-size: 1.2em;
+            color: #555;
+        }
+
+        /* Navigation */
+        .nav {
+            background-color: #007bff;
+            padding: 10px 0;
+            text-align: center;
+        }
+
+        .nav a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 0 15px;
+            transition: color 0.3s ease;
+        }
+
+        .nav a:hover {
+            color: #f4f7f9;
+        }
+
+        /* Section Styling */
+        .section {
+            background-color: #ffffff;
+            margin-top: 20px;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+        }
+
+        .section h2 {
+            color: #007bff;
+            border-bottom: 2px solid #007bff;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+
+        /* About Me */
+        .profile-pic {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 20px;
+            border: 3px solid #007bff;
+        }
+
+        .about-me {
+            text-align: center;
+        }
+
+        /* Skills */
+        .skills-list {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: center;
+        }
+
+        .skills-list li {
+            background-color: #e2eafc;
+            color: #007bff;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-weight: bold;
+            font-size: 0.9em;
+        }
+
+        /* Projects */
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .project-card {
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .project-card h3 {
+            margin-top: 0;
+            color: #007bff;
+        }
+
+        .project-card a {
+            color: #007bff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        
+        .project-card a:hover {
+            text-decoration: underline;
+        }
+
+        /* Contact */
+        .contact-list {
+            list-style: none;
+            padding: 0;
+            text-align: center;
+        }
+
+        .contact-list li {
+            display: inline-block;
+            margin: 0 15px;
+        }
+
+        .contact-list a {
+            color: #007bff;
+            font-size: 1.2em;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .contact-list a:hover {
+            color: #0056b3;
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            padding: 20px;
+            margin-top: 20px;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <h1>SUBHAM MISHRA</h1>
+            <p>Computer Science Student | frontend Developer</p>
+        </div>
+    </header>
+
+    <nav class="nav">
+        <div class="container">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <main class="container">
+
+        <section id="about" class="section about-me">
+            <h2>About Me</h2>
+            <img src="./image1.jpg" alt="Your Profile Picture" class="profile-pic">
+            <p>
+               Hello! I'm Subham Mishra, a recent B.Tech graduate in Computer Science with a strong passion for writing clean, efficient, and maintainable code. I have a solid foundation in HTML, CSS, SQL, and Python, and I’m always eager to learn and take on new challenges in the tech space.
+
+In addition to my technical skills, I enjoy exploring my creative side through design tools like Adobe Photoshop and Canva, which I often use for design-related projects and personal branding.
+
+I'm excited to apply my skills and problem-solving abilities in a professional environment where I can contribute to innovative and impactful projects. I'm particularly driven by opportunities that allow me to grow, collaborate, and make meaningful contributions through both code and creativity.
+            </p>
+        </section>
+
+        ---
+
+        <section id="skills" class="section">
+            <h2>Skills</h2>
+            <ul class="skills-list">
+                <li>Python</li>
+                <li>Java</li>
+                <li>Photoshop</li>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>canva</li>
+                <li>Git</li>
+                <li>SQL</li>
+            </ul>
+        </section>
+
+        ---
+
+        <section id="projects" class="section">
+            <h2>Projects</h2>
+            <div class="project-grid">
+                <div class="project-card">
+                    <h3>Project Name 1</h3>
+                    <p>
+                        Created a digital comic platform to get and share all your collection in a cetralized platfrom using technology reactJS and nodeJs
+                    </p>
+                    <a href="https://comics-zone-8paq.vercel.app/">View on GitHub</a>
+                </div>
+
+                <div class="project-card">
+                    <h3>Project Name 2</h3>
+                    <p>
+                        Full Stack Development & Creative Design Project Built a dynamic web solution using HTML, CSS, JavaScript, and enhanced visuals with Photoshop for a freelance client.
+                    </p>
+                    <a href="https://subhammishra17.github.io/my-project2.../">View on GitHub</a>
+                </div>
+
+                <div class="project-card">
+                    <h3>Project Name 3</h3>
+                    <p>
+                        Built an interactive Food Website with responsive design and dynamic features using HTML, CSS, and JavaScript.
+                    </p>
+                    <a href="https://subhammishra17.github.io/project-3./">View on GitHub</a>
+                </div>
+            </div>
+        </section>
+
+        ---
+
+        <section id="contact" class="section">
+            <h2>Contact</h2>
+            <p style="text-align: center;">I'd love to connect! Feel free to reach out to me.</p>
+            <ul class="contact-list">
+                <li><a href="subhammishra.1705@gmail.com">Gmail</a></li>
+                <li><a href="https://www.linkedin.com/in/subham-mishra-889237347?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">LinkedIn</a></li>
+                
+            </ul>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 SUBHAM MISHRA. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
